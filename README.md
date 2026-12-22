@@ -1,0 +1,3 @@
+# Plandex
+
+Windows reference.
