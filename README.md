@@ -62,3 +62,4 @@ Most mornings start with a task loaded into plan mode from the terminal. The dev
 Plandex is an open source project; its name and any related marks belong to their respective owners. This page is an independent write-up about the tool and is not affiliated with or endorsed by the project.
 
 <!-- m:c1b0fb0b26 -->
+
